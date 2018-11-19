@@ -11,6 +11,7 @@
   - Detalii suplimentare
 
 ## Masinile trebuie sa aiba:
+  - CodUnicMasina
   - Marca
   - Model
   - Pret
